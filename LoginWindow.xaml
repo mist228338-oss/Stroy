@@ -1,0 +1,19 @@
+<Window x:Class="Shop.LoginWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Вход в систему" Width="440" Height="600" MinHeight="560"
+        WindowStartupLocation="CenterScreen" Icon="Assets/app.ico">
+    <Border Background="{DynamicResource Bg2Brush}" Margin="24" CornerRadius="8" Padding="24">
+        <StackPanel TextElement.Foreground="{DynamicResource OnBg2Brush}" VerticalAlignment="Center">
+            <Image Source="Assets/icon.png" Height="120" Stretch="Uniform" Margin="0,0,0,12"/>
+            <TextBlock Text="Вход в систему" FontSize="20" FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,16"/>
+            <TextBlock Text="Логин"/>
+            <TextBox x:Name="LoginBox"/>
+            <TextBlock Text="Пароль"/>
+            <PasswordBox x:Name="PassBox"/>
+            <TextBlock x:Name="Err" Visibility="Collapsed" TextWrapping="Wrap" Foreground="#7A0013" Background="#FDE7EA" Padding="8" Margin="0,0,0,8"/>
+            <Button Content="Войти" IsDefault="True" Style="{StaticResource Primary}" Click="Login_Click"/>
+            <Button Content="Войти как гость" Click="Guest_Click"/>
+        </StackPanel>
+    </Border>
+</Window>

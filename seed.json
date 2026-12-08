@@ -1,0 +1,686 @@
+{
+ "products": [
+  {
+   "article": "PMEZMH",
+   "name": "Цемент",
+   "unit": "шт.",
+   "price": 440.0,
+   "supplier": "М500",
+   "manufacturer": "М500",
+   "category": "Общестроительные материалы",
+   "discount": 8,
+   "stock": 34,
+   "description": "Цемент Евроцемент М500 Д0 ЦЕМ I 42,5 50 кг",
+   "photo": "pmezmh.jpg"
+  },
+  {
+   "article": "BPV4MM",
+   "name": "Пленка техническая",
+   "unit": "шт.",
+   "price": 8.0,
+   "supplier": "Изостронг",
+   "manufacturer": "Изостронг",
+   "category": "Общестроительные материалы",
+   "discount": 8,
+   "stock": 2,
+   "description": "Пленка техническая полиэтиленовая Изостронг 60 мк 3 м рукав 1,5 м, пог.м",
+   "photo": "bpv4mm.jpg"
+  },
+  {
+   "article": "JVL42J",
+   "name": "Пленка техническая",
+   "unit": "шт.",
+   "price": 13.0,
+   "supplier": "Изостронг",
+   "manufacturer": "Изостронг",
+   "category": "Общестроительные материалы",
+   "discount": 4,
+   "stock": 34,
+   "description": "Пленка техническая полиэтиленовая Изостронг 100 мк 3 м рукав 1,5 м, пог.м",
+   "photo": "jvl42j.jpg"
+  },
+  {
+   "article": "F895RB",
+   "name": "Песок строительный",
+   "unit": "шт.",
+   "price": 102.0,
+   "supplier": "Knauf",
+   "manufacturer": "Knauf",
+   "category": "Общестроительные материалы",
+   "discount": 6,
+   "stock": 7,
+   "description": "Песок строительный 50 кг",
+   "photo": "f895rb.jpg"
+  },
+  {
+   "article": "3XBOTN",
+   "name": "Керамзит фракция",
+   "unit": "шт.",
+   "price": 110.0,
+   "supplier": "MixMaster",
+   "manufacturer": "MixMaster",
+   "category": "Общестроительные материалы",
+   "discount": 5,
+   "stock": 21,
+   "description": "Керамзит фракция 10-20 мм 0,05 куб.м",
+   "photo": "3xbotn.jpeg"
+  },
+  {
+   "article": "3L7RCZ",
+   "name": "Газобетон",
+   "unit": "шт.",
+   "price": 7400.0,
+   "supplier": "ЛСР",
+   "manufacturer": "ЛСР",
+   "category": "Стеновые и фасадные материалы",
+   "discount": 2,
+   "stock": 20,
+   "description": "Газобетон ЛСР 100х250х625 мм D400",
+   "photo": "3l7rcz.jpg"
+  },
+  {
+   "article": "S72AM3",
+   "name": "Пазогребневая плита",
+   "unit": "шт.",
+   "price": 500.0,
+   "supplier": "ВОЛМА",
+   "manufacturer": "ВОЛМА",
+   "category": "Стеновые и фасадные материалы",
+   "discount": 5,
+   "stock": 35,
+   "description": "Пазогребневая плита ВОЛМА Гидро 667х500х80 мм полнотелая",
+   "photo": "s72am3.jpg"
+  },
+  {
+   "article": "2G3280",
+   "name": "Угол наружный",
+   "unit": "шт.",
+   "price": 795.0,
+   "supplier": "Vinylon",
+   "manufacturer": "Vinylon",
+   "category": "Стеновые и фасадные материалы",
+   "discount": 9,
+   "stock": 20,
+   "description": "Угол наружный Vinylon 3050 мм серо-голубой",
+   "photo": "2g3280.jpg"
+  },
+  {
+   "article": "MIO8YV",
+   "name": "Кирпич",
+   "unit": "шт.",
+   "price": 30.0,
+   "supplier": "ВОЛМА",
+   "manufacturer": "ВОЛМА",
+   "category": "Стеновые и фасадные материалы",
+   "discount": 9,
+   "stock": 31,
+   "description": "Кирпич рядовой Боровичи полнотелый М150 250х120х65 мм 1NF",
+   "photo": "mio8yv.jpg"
+  },
+  {
+   "article": "UER2QD",
+   "name": "Скоба для пазогребневой плиты",
+   "unit": "шт.",
+   "price": 25.0,
+   "supplier": "Knauf",
+   "manufacturer": "Knauf",
+   "category": "Стеновые и фасадные материалы",
+   "discount": 8,
+   "stock": 27,
+   "description": "Скоба для пазогребневой плиты Knauf С1 120х100 мм",
+   "photo": "uer2qd.jpg"
+  },
+  {
+   "article": "ZR70B4",
+   "name": "Кирпич",
+   "unit": "шт.",
+   "price": 16.0,
+   "supplier": "Павловский завод",
+   "manufacturer": "Павловский завод",
+   "category": "Стеновые и фасадные материалы",
+   "discount": 3,
+   "stock": 0,
+   "description": "Кирпич рядовой силикатный Павловский завод полнотелый М200 250х120х65 мм 1NF",
+   "photo": null
+  },
+  {
+   "article": "LPDDM4",
+   "name": "Штукатурка гипсовая",
+   "unit": "шт.",
+   "price": 500.0,
+   "supplier": "Knauf",
+   "manufacturer": "Knauf",
+   "category": "Сухие строительные смеси и гидроизоляция",
+   "discount": 6,
+   "stock": 38,
+   "description": "Штукатурка гипсовая Knauf Ротбанд 30 кг",
+   "photo": null
+  },
+  {
+   "article": "LQ48MW",
+   "name": "Штукатурка гипсовая",
+   "unit": "шт.",
+   "price": 462.0,
+   "supplier": "Weber",
+   "manufacturer": "Weber",
+   "category": "Сухие строительные смеси и гидроизоляция",
+   "discount": 6,
+   "stock": 33,
+   "description": "Штукатурка гипсовая Knauf МП-75 машинная 30 кг",
+   "photo": null
+  },
+  {
+   "article": "O43COU",
+   "name": "Шпаклевка",
+   "unit": "шт.",
+   "price": 750.0,
+   "supplier": "ВОЛМА",
+   "manufacturer": "ВОЛМА",
+   "category": "Сухие строительные смеси и гидроизоляция",
+   "discount": 1,
+   "stock": 16,
+   "description": "Шпаклевка полимерная Weber.vetonit LR + для сухих помещений белая 20 кг",
+   "photo": null
+  },
+  {
+   "article": "M26EXW",
+   "name": "Клей для плитки, керамогранита и камня",
+   "unit": "шт.",
+   "price": 340.0,
+   "supplier": "Knauf",
+   "manufacturer": "Knauf",
+   "category": "Сухие строительные смеси и гидроизоляция",
+   "discount": 8,
+   "stock": 0,
+   "description": "Клей для плитки, керамогранита и камня Крепс Усиленный серый (класс С1) 25 кг",
+   "photo": null
+  },
+  {
+   "article": "K0YACK",
+   "name": "Смесь цементно-песчаная",
+   "unit": "шт.",
+   "price": 160.0,
+   "supplier": "MixMaster",
+   "manufacturer": "MixMaster",
+   "category": "Сухие строительные смеси и гидроизоляция",
+   "discount": 8,
+   "stock": 19,
+   "description": "Смесь цементно-песчаная (ЦПС) 300 по ТУ MixMaster Универсал 25 кг",
+   "photo": null
+  },
+  {
+   "article": "ASPXSG",
+   "name": "Ровнитель",
+   "unit": "шт.",
+   "price": 711.0,
+   "supplier": "Weber",
+   "manufacturer": "Weber",
+   "category": "Сухие строительные смеси и гидроизоляция",
+   "discount": 10,
+   "stock": 20,
+   "description": "Ровнитель (наливной пол) финишный Weber.vetonit 4100 самовыравнивающийся высокопрочный 20 кг",
+   "photo": null
+  },
+  {
+   "article": "ZKQ5FF",
+   "name": "Лезвие для ножа",
+   "unit": "шт.",
+   "price": 65.0,
+   "supplier": "Hesler",
+   "manufacturer": "Hesler",
+   "category": "Ручной инструмент",
+   "discount": 6,
+   "stock": 6,
+   "description": "Лезвие для ножа Hesler 18 мм прямое (10 шт.)",
+   "photo": null
+  },
+  {
+   "article": "4WZEOT",
+   "name": "Лезвие для ножа",
+   "unit": "шт.",
+   "price": 110.0,
+   "supplier": "Armero",
+   "manufacturer": "Armero",
+   "category": "Ручной инструмент",
+   "discount": 6,
+   "stock": 17,
+   "description": "Лезвие для ножа Armero 18 мм прямое (10 шт.)",
+   "photo": null
+  },
+  {
+   "article": "4JR1HN",
+   "name": "Шпатель",
+   "unit": "шт.",
+   "price": 26.0,
+   "supplier": "Hesler",
+   "manufacturer": "Hesler",
+   "category": "Ручной инструмент",
+   "discount": 6,
+   "stock": 7,
+   "description": "Шпатель малярный 100 мм с пластиковой ручкой",
+   "photo": null
+  },
+  {
+   "article": "Z3XFSP",
+   "name": "Нож строительный",
+   "unit": "шт.",
+   "price": 63.0,
+   "supplier": "Hesler",
+   "manufacturer": "Hesler",
+   "category": "Ручной инструмент",
+   "discount": 8,
+   "stock": 5,
+   "description": "Нож строительный Hesler 18 мм с ломающимся лезвием пластиковый корпус",
+   "photo": null
+  },
+  {
+   "article": "I6MH89",
+   "name": "Валик",
+   "unit": "шт.",
+   "price": 326.0,
+   "supplier": "Wenzo Roma",
+   "manufacturer": "Wenzo Roma",
+   "category": "Ручной инструмент",
+   "discount": 12,
+   "stock": 3,
+   "description": "Валик Wenzo Roma полиакрил 250 мм ворс 18 мм для красок грунтов и антисептиков на водной основе с рукояткой",
+   "photo": null
+  },
+  {
+   "article": "83M5ME",
+   "name": "Кисть",
+   "unit": "шт.",
+   "price": 122.0,
+   "supplier": "Armero",
+   "manufacturer": "Armero",
+   "category": "Ручной инструмент",
+   "discount": 9,
+   "stock": 26,
+   "description": "Кисть плоская смешанная щетина 100х12 мм для красок и антисептиков на водной основе",
+   "photo": null
+  },
+  {
+   "article": "61PGH3",
+   "name": "Очки защитные",
+   "unit": "шт.",
+   "price": 184.0,
+   "supplier": "KILIMGRIN",
+   "manufacturer": "KILIMGRIN",
+   "category": "Защита лица, глаз, головы",
+   "discount": 6,
+   "stock": 25,
+   "description": "Очки защитные Delta Plus KILIMANDJARO (KILIMGRIN) открытые с прозрачными линзами",
+   "photo": null
+  },
+  {
+   "article": "GN6ICZ",
+   "name": "Каска защитная",
+   "unit": "шт.",
+   "price": 154.0,
+   "supplier": "Исток",
+   "manufacturer": "Исток",
+   "category": "Защита лица, глаз, головы",
+   "discount": 15,
+   "stock": 8,
+   "description": "Каска защитная Исток (КАС001О) оранжевая",
+   "photo": null
+  },
+  {
+   "article": "Z3LO0U",
+   "name": "Очки защитные",
+   "unit": "шт.",
+   "price": 228.0,
+   "supplier": "RUIZ",
+   "manufacturer": "RUIZ",
+   "category": "Защита лица, глаз, головы",
+   "discount": 9,
+   "stock": 11,
+   "description": "Очки защитные Delta Plus RUIZ (RUIZ1VI) закрытые с прозрачными линзами",
+   "photo": null
+  },
+  {
+   "article": "QHNOKR",
+   "name": "Маска защитная",
+   "unit": "шт.",
+   "price": 251.0,
+   "supplier": "Исток",
+   "manufacturer": "Исток",
+   "category": "Защита лица, глаз, головы",
+   "discount": 2,
+   "stock": 22,
+   "description": "Маска защитная Исток (ЩИТ001) ударопрочная и термостойкая",
+   "photo": null
+  },
+  {
+   "article": "EQ6RKO",
+   "name": "Подшлемник",
+   "unit": "шт.",
+   "price": 36.0,
+   "supplier": "Husqvarna",
+   "manufacturer": "Husqvarna",
+   "category": "Защита лица, глаз, головы",
+   "discount": 17,
+   "stock": 22,
+   "description": "Подшлемник для каски одноразовый",
+   "photo": null
+  },
+  {
+   "article": "81F1WG",
+   "name": "Каска защитная",
+   "unit": "шт.",
+   "price": 1500.0,
+   "supplier": "Delta",
+   "manufacturer": "Delta",
+   "category": "Защита лица, глаз, головы",
+   "discount": 2,
+   "stock": 13,
+   "description": "Каска защитная Delta Plus BASEBALL DIAMOND V UP (DIAM5UPBCFLBS) белая",
+   "photo": null
+  },
+  {
+   "article": "0YGHZ7",
+   "name": "Очки защитные",
+   "unit": "шт.",
+   "price": 700.0,
+   "supplier": "Husqvarna",
+   "manufacturer": "Husqvarna",
+   "category": "Защита лица, глаз, головы",
+   "discount": 9,
+   "stock": 36,
+   "description": "Очки защитные Husqvarna Clear (5449638-01) открытые с прозрачными линзами",
+   "photo": null
+  }
+ ],
+ "users": [
+  {
+   "role": "Администратор",
+   "fio": "Ворсин Петр Евгеньевич",
+   "login": "94d5ous@gmail.com",
+   "password": "uzWC67"
+  },
+  {
+   "role": "Администратор",
+   "fio": "Старикова Елена Павловна",
+   "login": "uth4iz@mail.com",
+   "password": "2L6KZG"
+  },
+  {
+   "role": "Администратор",
+   "fio": "Одинцов Серафим Артёмович",
+   "login": "yzls62@outlook.com",
+   "password": "JlFRCZ"
+  },
+  {
+   "role": "Менеджер",
+   "fio": "Степанов Михаил Артёмович",
+   "login": "1diph5e@tutanota.com",
+   "password": "8ntwUp"
+  },
+  {
+   "role": "Менеджер",
+   "fio": "Ворсин Петр Евгеньевич",
+   "login": "tjde7c@yahoo.com",
+   "password": "YOyhfR"
+  },
+  {
+   "role": "Менеджер",
+   "fio": "Старикова Елена Павловна",
+   "login": "wpmrc3do@tutanota.com",
+   "password": "RSbvHv"
+  },
+  {
+   "role": "Авторизированный клиент",
+   "fio": "Михайлюк Анна Вячеславовна",
+   "login": "5d4zbu@tutanota.com",
+   "password": "rwVDh9"
+  },
+  {
+   "role": "Авторизированный клиент",
+   "fio": "Ситдикова Елена Анатольевна",
+   "login": "ptec8ym@yahoo.com",
+   "password": "LdNyos"
+  },
+  {
+   "role": "Авторизированный клиент",
+   "fio": "Никифорова Весения Николаевна",
+   "login": "1qz4kw@mail.com",
+   "password": "gynQMT"
+  },
+  {
+   "role": "Авторизированный клиент",
+   "fio": "Сазонов Руслан Германович",
+   "login": "4np6se@mail.com",
+   "password": "AtnDjr"
+  }
+ ],
+ "pickup": [
+  "420151, г. Лесной, ул. Вишневая, 32",
+  "125061, г. Лесной, ул. Подгорная, 8",
+  "630370, г. Лесной, ул. Шоссейная, 24",
+  "400562, г. Лесной, ул. Зеленая, 32",
+  "614510, г. Лесной, ул. Маяковского, 47",
+  "410542, г. Лесной, ул. Светлая, 46",
+  "620839, г. Лесной, ул. Цветочная, 8",
+  "443890, г. Лесной, ул. Коммунистическая, 1",
+  "603379, г. Лесной, ул. Спортивная, 46",
+  "603721, г. Лесной, ул. Гоголя, 41",
+  "410172, г. Лесной, ул. Северная, 13",
+  "614611, г. Лесной, ул. Молодежная, 50",
+  "454311, г.Лесной, ул. Новая, 19",
+  "660007, г.Лесной, ул. Октябрьская, 19",
+  "603036, г. Лесной, ул. Садовая, 4",
+  "394060, г.Лесной, ул. Фрунзе, 43",
+  "410661, г. Лесной, ул. Школьная, 50",
+  "625590, г. Лесной, ул. Коммунистическая, 20",
+  "625683, г. Лесной, ул. 8 Марта",
+  "450983, г.Лесной, ул. Комсомольская, 26",
+  "394782, г. Лесной, ул. Чехова, 3",
+  "603002, г. Лесной, ул. Дзержинского, 28",
+  "450558, г. Лесной, ул. Набережная, 30",
+  "344288, г. Лесной, ул. Чехова, 1",
+  "614164, г.Лесной, ул. Степная, 30",
+  "394242, г. Лесной, ул. Коммунистическая, 43",
+  "660540, г. Лесной, ул. Солнечная, 25",
+  "125837, г. Лесной, ул. Шоссейная, 40",
+  "125703, г. Лесной, ул. Партизанская, 49",
+  "625283, г. Лесной, ул. Победы, 46",
+  "614753, г. Лесной, ул. Полевая, 35",
+  "426030, г. Лесной, ул. Маяковского, 44",
+  "450375, г. Лесной ул. Клубная, 44",
+  "625560, г. Лесной, ул. Некрасова, 12",
+  "630201, г. Лесной, ул. Комсомольская, 17",
+  "190949, г. Лесной, ул. Мичурина, 26"
+ ],
+ "orders": [
+  {
+   "id": 1,
+   "items": [
+    {
+     "article": "PMEZMH",
+     "qty": 2
+    },
+    {
+     "article": "BPV4MM",
+     "qty": 2
+    }
+   ],
+   "date_order": "2025-02-27",
+   "date_delivery": "2025-04-20",
+   "pickup_id": 1,
+   "client": "Михайлюк Анна Вячеславовна",
+   "code": "901",
+   "status": "Завершен"
+  },
+  {
+   "id": 2,
+   "items": [
+    {
+     "article": "JVL42J",
+     "qty": 1
+    },
+    {
+     "article": "F895RB",
+     "qty": 1
+    }
+   ],
+   "date_order": "2024-09-28",
+   "date_delivery": "2025-04-21",
+   "pickup_id": 11,
+   "client": "Ситдикова Елена Анатольевна",
+   "code": "902",
+   "status": "Завершен"
+  },
+  {
+   "id": 3,
+   "items": [
+    {
+     "article": "3XBOTN",
+     "qty": 10
+    },
+    {
+     "article": "3L7RCZ",
+     "qty": 10
+    }
+   ],
+   "date_order": "2025-03-21",
+   "date_delivery": "2025-04-22",
+   "pickup_id": 2,
+   "client": "Никифорова Весения Николаевна",
+   "code": "903",
+   "status": "Завершен"
+  },
+  {
+   "id": 4,
+   "items": [
+    {
+     "article": "S72AM3",
+     "qty": 5
+    },
+    {
+     "article": "2G3280",
+     "qty": 4
+    }
+   ],
+   "date_order": "2025-02-20",
+   "date_delivery": "2025-04-23",
+   "pickup_id": 11,
+   "client": "Сазонов Руслан Германович",
+   "code": "904",
+   "status": "Завершен"
+  },
+  {
+   "id": 5,
+   "items": [
+    {
+     "article": "MIO8YV",
+     "qty": 2
+    },
+    {
+     "article": "UER2QD",
+     "qty": 2
+    }
+   ],
+   "date_order": "2025-03-17",
+   "date_delivery": "2025-04-24",
+   "pickup_id": 2,
+   "client": "Михайлюк Анна Вячеславовна",
+   "code": "905",
+   "status": "Завершен"
+  },
+  {
+   "id": 6,
+   "items": [
+    {
+     "article": "ZR70B4",
+     "qty": 1
+    },
+    {
+     "article": "LPDDM4",
+     "qty": 1
+    }
+   ],
+   "date_order": "2025-03-01",
+   "date_delivery": "2025-04-25",
+   "pickup_id": 15,
+   "client": "Ситдикова Елена Анатольевна",
+   "code": "906",
+   "status": "Завершен"
+  },
+  {
+   "id": 7,
+   "items": [
+    {
+     "article": "LQ48MW",
+     "qty": 10
+    },
+    {
+     "article": "O43COU",
+     "qty": 10
+    }
+   ],
+   "date_order": "30.02.2025",
+   "date_delivery": "2025-04-26",
+   "pickup_id": 3,
+   "client": "Никифорова Весения Николаевна",
+   "code": "907",
+   "status": "Завершен"
+  },
+  {
+   "id": 8,
+   "items": [
+    {
+     "article": "M26EXW",
+     "qty": 5
+    },
+    {
+     "article": "K0YACK",
+     "qty": 4
+    }
+   ],
+   "date_order": "2025-03-31",
+   "date_delivery": "2025-04-27",
+   "pickup_id": 19,
+   "client": "Сазонов Руслан Германович",
+   "code": "908",
+   "status": "Новый"
+  },
+  {
+   "id": 9,
+   "items": [
+    {
+     "article": "ASPXSG",
+     "qty": 5
+    },
+    {
+     "article": "ZKQ5FF",
+     "qty": 1
+    }
+   ],
+   "date_order": "2025-04-02",
+   "date_delivery": "2025-04-28",
+   "pickup_id": 5,
+   "client": "Никифорова Весения Николаевна",
+   "code": "909",
+   "status": "Новый"
+  },
+  {
+   "id": 10,
+   "items": [
+    {
+     "article": "4WZEOT",
+     "qty": 5
+    },
+    {
+     "article": "4JR1HN",
+     "qty": 5
+    }
+   ],
+   "date_order": "2025-04-03",
+   "date_delivery": "2025-04-29",
+   "pickup_id": 19,
+   "client": "Сазонов Руслан Германович",
+   "code": "910",
+   "status": "Новый"
+  }
+ ]
+}
